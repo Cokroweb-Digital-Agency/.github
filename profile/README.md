@@ -94,4 +94,4 @@ Bisa, tanpa biaya transport di Klaten dan Yogyakarta. Di luar itu kami bekerja j
 - **Website:** [cokroweb.id](https://cokroweb.id)
 - **Alamat:** [Jl. STM TC Magerjo No.4, Magerejo, Nangsri, Kec. Manisrenggo, Kabupaten Klaten, Jawa Tengah 57485](https://maps.google.com/?cid=11748479072454957473)
 
-[LinkedIn](https://www.linkedin.com/company/cokroweb-digital-agency/) · [Instagram](https://www.instagram.com/cokroweb) · [TikTok](https://www.tiktok.com/@cokroweb) · [Threads](https://www.threads.com/@cokroweb) · [Facebook](https://www.facebook.com/profile.php?id=61594359394274) · [YouTube](https://www.youtube.com/@cokroweb)
+[LinkedIn](https://www.linkedin.com/company/cokroweb-digital-agency/) · [Instagram](https://www.instagram.com/cokroweb) · [TikTok](https://www.tiktok.com/@cokroweb) · [Threads](https://www.threads.com/@cokroweb) · [Facebook](https://www.facebook.com/cokrowebdigital) · [YouTube](https://www.youtube.com/@cokroweb)
