@@ -4,9 +4,7 @@ Cokroweb membangun website, sistem digital, dan otomasi AI yang mengikuti cara b
 
 Berbasis di Klaten, melayani seluruh Indonesia.
 
-### Layanan
-
-| | |
+| Layanan | Yang kami kerjakan |
 | :--- | :--- |
 | [AI Automation](https://cokroweb.id/layanan/ai-automation) | Chatbot, alur kerja otomatis, dan audit otomasi |
 | [Website](https://cokroweb.id/layanan/website) | Company profile, landing page, toko online, dan website custom |
